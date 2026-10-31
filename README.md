@@ -2,7 +2,7 @@
 
 # Michele Oliveira
 
-**Analytics | Data Science | AI Agents & Automation**
+**Data Science | Bioinformatics | AI Agents & Automation**
 
 <img src="https://img.shields.io/badge/-%E2%80%8B-C9929B?style=flat-square&labelColor=C9929B" width="100%" height="3" />
 
@@ -10,8 +10,7 @@
 
 ### About me
 
-I work with business, epidemiological, and biological data to support strategic decisions. With experience in automation, process improvement, and project management. I transform complex data into information that generates measurable results, productivity, and innovation.
-Well-developed archetypes: Prototyper, Builder, Sweeper. Archetypes in development: Grower, Maintainer.
+I am a biomedical scientist working in the field of data. I began my career in the health sciences and later transitioned into technology, where I have worked with business, epidemiological, biological, and industrial data to support decision-making and innovation. My experience also encompasses automation, process improvement, and project management. Currently, I focus on data science, bioinformatics, and AI agents. I am expanding my scope of expertise and am currently studying cloud computing and IoT.
 
 ***Education***
 
@@ -24,15 +23,14 @@ Well-developed archetypes: Prototyper, Builder, Sweeper. Archetypes in developme
 
 ### Tech Stack
 
-**Analytics & Data Science**
+**Data Science & Bioinformatics**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat-square&logo=sqlite&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Singularity](https://img.shields.io/badge/Singularity-5A2D82?style=flat-square)
-![Conda](https://img.shields.io/badge/Conda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 
@@ -51,19 +49,13 @@ Well-developed archetypes: Prototyper, Builder, Sweeper. Archetypes in developme
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1B4B91?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-E8A33D?style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-3776AB?style=flat-square&logo=python&logoColor=white)
 ![RPA Framework](https://img.shields.io/badge/RPA%20Framework-00A99D?style=flat-square)
 
 
 **Cloud**
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
 
 **Supporting Skills: Web Development**
