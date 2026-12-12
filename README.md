@@ -58,15 +58,6 @@ I am a biomedical scientist working in the field of data. I began my career in t
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logoColor=white)
 
 
-**Supporting Skills: Web Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-
 <img src="https://img.shields.io/badge/-%E2%80%8B-C9929B?style=flat-square&labelColor=C9929B" width="100%" height="3" />
 
 <img height="125" src="https://streak-stats.demolab.com/?user=micheleoliveiracod&hide_border=true&background=0d1117&ring=C9929B&fire=C9929B&currStreakLabel=C9929B&sideLabels=C9929B&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" /> <img height="125" src="https://github-readme-stats-eta-three-61.vercel.app/api?username=micheleoliveiracod&show_icons=true&hide_border=true&bg_color=0d1117&title_color=C9929B&icon_color=C9929B&text_color=c9d1d9&count_private=true" />
